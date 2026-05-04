@@ -1,0 +1,1 @@
+# mysqlScript_architecturalFirm
